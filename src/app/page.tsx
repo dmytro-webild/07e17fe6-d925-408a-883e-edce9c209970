@@ -59,7 +59,7 @@ export default function LandingPage() {
         { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777979097241-ne2zfj11.jpg", alt: "Staff member 4" },
         { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777979135490-e5z7weun.jpg", alt: "Staff member 5" },
       ]}
-      avatarText="Trusted by over 5,000 families"
+      avatarText="Trusted by over 3,000 families"
       marqueeItems={[
         { type: "text", text: "Dignified Care" },
         { type: "text", text: "Affordable Plans" },
