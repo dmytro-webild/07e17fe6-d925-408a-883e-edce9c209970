@@ -92,7 +92,7 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       features={[
-        { title: "Full Funeral Planning", description: "End-to-end management of all burial requirements.", imageSrc: "http://img.b2bpic.net/free-photo/couple-having-date-together-luxurious-restaurant_23-2150517454.jpg", buttonIcon: Heart },
+        { title: "Full Funeral Planning", description: "End-to-end management of all burial requirements.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777981446519-0gyg725z.jpg", buttonIcon: Heart },
         { title: "Casket Selection", description: "Diverse range of high-quality caskets and coffins.", imageSrc: "http://img.b2bpic.net/free-photo/graveyard-background-concept_23-2149585191.jpg", buttonIcon: Shield },
         { title: "Funeral Transport", description: "Reliable hearse and limousine service for the day.", imageSrc: "http://img.b2bpic.net/free-photo/taxi-driver-getting-ready-customer_23-2149273222.jpg", buttonIcon: Truck },
         { title: "Bereavement Support", description: "Professional counseling for your grieving family.", imageSrc: "http://img.b2bpic.net/free-photo/mourning-family-dressed-black-crying-grave-cemetery_23-2149435451.jpg", buttonIcon: MessageCircle },
