@@ -120,11 +120,11 @@ export default function LandingPage() {
         {
           id: "standard",          title: "Standard Plan",          period: "/month",          price: "R300",          features: ["Flat lid casket", "Three-tie design", "Main member coverage", "10 dependants cover", "3 months probation"],
           button: { text: "Choose Standard" },
-          imageSrc: "http://img.b2bpic.net/free-photo/family-visiting-grave-loved-one_23-2149125634.jpg?_wi=1",          imageAlt: "Family visiting grave of loved one"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777984835014-jb3dphbh.jpg",          imageAlt: "Family visiting grave of loved one"},
         {
           id: "casket",          title: "Casket Plan",          period: "/month",          price: "R1000",          features: ["Premium casket", "Full casket honours", "Main member coverage", "6 dependants cover", "3 months probation"],
           button: { text: "Choose Premium" },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777980300622-ed8r0fbi.jpg",          imageAlt: "Family visiting grave of loved one"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777984873938-owmu9gbr.jpg",          imageAlt: "Family visiting grave of loved one"},
       ]}
       title="Funeral Plans & Packages"
       description="Transparent, affordable packages designed to provide peace of mind for you and your family."
