@@ -49,7 +49,7 @@ export default function LandingPage() {
         { text: "View Our Plans", href: "/plans" },
         { text: "Contact Us", href: "#contact" },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1775984966345-ka81w1be.jpg?_wi=1"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777981255067-aehbn3xj.jpg"
       imageAlt="Matjokane Funeral Services ceremony setup"
       mediaAnimation="blur-reveal"
       avatars={[
