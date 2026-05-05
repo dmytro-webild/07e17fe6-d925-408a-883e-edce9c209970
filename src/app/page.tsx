@@ -157,7 +157,7 @@ export default function LandingPage() {
       tag="Contact Us"
       title="We are here to support you"
       description="4358 Lesedi Street, Extension 4, Pretoria, 0122. Operating hours: Mon-Fri 08:00–17:00, Sat 08:00–15:00, Sun 08:00–14:30. Call Now: +27 12 000 0000 for urgent inquiries."
-      imageSrc="http://img.b2bpic.net/free-photo/smiling-woman-looking-tablet_1157-1983.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777985400123-6tg5n05w.jpg"
       mediaAnimation="slide-up"
       buttonText="Send Message"
     />
