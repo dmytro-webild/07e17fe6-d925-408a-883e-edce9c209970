@@ -89,7 +89,7 @@ export default function LandingPage() {
         { value: "100%", title: "Dedication" },
         { value: "24/7", title: "Support" },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1775984966345-6me0zu71.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777985713796-p1o8msjt.jpg"
       imageAlt="Professional Matjokane funeral services staff"
       mediaAnimation="slide-up"
       metricsAnimation="blur-reveal"
@@ -101,7 +101,7 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       features={[
-        { title: "Full Funeral Planning", description: "End-to-end management of all burial requirements.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777985628263-bn7cvdjf.jpg", buttonIcon: Heart },
+        { title: "Full Funeral Planning", description: "End-to-end management of all burial requirements.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777985685388-164osboe.jpg", buttonIcon: Heart },
         { title: "Casket Selection", description: "Diverse range of high-quality caskets and coffins.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777983932225-mfejobnu.jpg", buttonIcon: Shield },
         { title: "Funeral Transport", description: "Reliable hearse for the service for the day.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777984048197-uvxwhjmf.jpg", buttonIcon: Truck },
         { title: "Bereavement Support", description: "Professional counseling for your grieving family.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777984691781-rw68ld0h.jpg", buttonIcon: MessageCircle },
