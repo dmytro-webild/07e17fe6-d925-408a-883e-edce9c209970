@@ -43,7 +43,7 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroBillboard
       background={{ variant: "gradient-bars" }}
-      title="Mintirho yavulavula "
+      title="MINTIRHO YA VULA VULA "
       description="Matjokane Funeral Services provides professional and supportive burial arrangements at 4358 Lesedi Street, Pretoria."
       buttons={[
         { text: "View Our Plans", href: "#pricing" },
