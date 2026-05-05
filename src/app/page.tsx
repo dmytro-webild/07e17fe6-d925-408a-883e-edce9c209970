@@ -138,9 +138,9 @@ export default function LandingPage() {
       useInvertedBackground={false}
       animationType="blur-reveal"
       products={[
-        { id: "g1", name: "Facility Presentation", price: "View", variant: "Gallery", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1775984966345-5qn1yy9o.png" },
-        { id: "g2", name: "Ceremony Setup", price: "View", variant: "Gallery", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1775984966345-2ojgj5vv.png" },
-        { id: "g3", name: "Funeral Fleet", price: "View", variant: "Gallery", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1775984966345-41as0oq2.png" },
+        { id: "g1", name: "Facility Presentation", price: "View", variant: "Gallery", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777984935370-e6x0p6if.jpg" },
+        { id: "g2", name: "Ceremony Setup", price: "View", variant: "Gallery", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777984986247-h1nbs2z9.jpg" },
+        { id: "g3", name: "Funeral Fleet", price: "View", variant: "Gallery", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777985051824-vowaiigi.jpg" },
         { id: "g4", name: "Professional Staff", price: "View", variant: "Gallery", imageSrc: "http://img.b2bpic.net/free-photo/people-visiting-praying-church-building_23-2151103971.jpg" },
         { id: "g5", name: "Ceremony Site", price: "View", variant: "Gallery", imageSrc: "http://img.b2bpic.net/free-photo/bouquet-pot_1157-784.jpg" },
         { id: "g6", name: "Transport Fleet", price: "View", variant: "Gallery", imageSrc: "http://img.b2bpic.net/free-photo/front-view-valet-parking-woman-s-car_23-2149901443.jpg" },
