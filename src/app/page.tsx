@@ -55,8 +55,8 @@ export default function LandingPage() {
       avatars={[
         { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777978894588-ijj2oxn0.jpg", alt: "Staff member 1" },
         { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777978933948-rckos5wl.jpg", alt: "Staff member 2" },
-        { src: "http://img.b2bpic.net/free-photo/family-visiting-grave-loved-one_23-2149125562.jpg", alt: "Staff member 3" },
-        { src: "http://img.b2bpic.net/free-photo/packages-wrapped_1122-834.jpg", alt: "Staff member 4" },
+        { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777979066191-suc1dpur.jpg", alt: "Staff member 3" },
+        { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777979097241-ne2zfj11.jpg", alt: "Staff member 4" },
         { src: "http://img.b2bpic.net/free-photo/mourning-family-together-cemetery_23-2149435485.jpg", alt: "Staff member 5" },
       ]}
       avatarText="Trusted by over 5,000 families"
