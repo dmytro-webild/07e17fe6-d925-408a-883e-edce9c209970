@@ -48,7 +48,7 @@ export default function PlansPage() {
               {
                 id: "casket",                title: "Casket Plan",                period: "/month",                price: "R1000",                features: ["Premium casket", "Full casket honours", "Main member coverage", "6 dependants cover", "3 months probation"],
                 button: { text: "Choose Premium" },
-                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1775984966345-ka81w1be.jpg?_wi=2",                imageAlt: "Family visiting grave of loved one"
+                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777979775305-tjc40e7d.jpg",                imageAlt: "Family visiting grave of loved one"
               },
             ]}
             title="Funeral Plans & Packages"
