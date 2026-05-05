@@ -104,7 +104,7 @@ export default function LandingPage() {
         { title: "Full Funeral Planning", description: "End-to-end management of all burial requirements.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777981446519-0gyg725z.jpg", buttonIcon: Heart },
         { title: "Casket Selection", description: "Diverse range of high-quality caskets and coffins.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777983932225-mfejobnu.jpg", buttonIcon: Shield },
         { title: "Funeral Transport", description: "Reliable hearse for the service for the day.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777984048197-uvxwhjmf.jpg", buttonIcon: Truck },
-        { title: "Bereavement Support", description: "Professional counseling for your grieving family.", imageSrc: "http://img.b2bpic.net/free-photo/mourning-family-dressed-black-crying-grave-cemetery_23-2149435451.jpg", buttonIcon: MessageCircle },
+        { title: "Bereavement Support", description: "Professional counseling for your grieving family.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777984691781-rw68ld0h.jpg", buttonIcon: MessageCircle },
       ]}
       title="Our Professional Services"
       description="Comprehensive funeral solutions tailored to honor your loved one's memory with tradition and excellence."
