@@ -53,8 +53,8 @@ export default function LandingPage() {
       imageAlt="Matjokane Funeral Services ceremony setup"
       mediaAnimation="blur-reveal"
       avatars={[
-        { src: "http://img.b2bpic.net/free-photo/family-cemetery-holding-hands-while-priest-reads-from-bible_23-2149435524.jpg", alt: "Staff member 1" },
-        { src: "http://img.b2bpic.net/free-photo/man-psychologist-hugging-after-sharing-addiction-progress-with-aa-meeting-group-psychotherapist-congratulating-person-celebrating-achievement-with-hug-therapy-session_482257-34871.jpg", alt: "Staff member 2" },
+        { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777978894588-ijj2oxn0.jpg", alt: "Staff member 1" },
+        { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777978933948-rckos5wl.jpg", alt: "Staff member 2" },
         { src: "http://img.b2bpic.net/free-photo/family-visiting-grave-loved-one_23-2149125562.jpg", alt: "Staff member 3" },
         { src: "http://img.b2bpic.net/free-photo/packages-wrapped_1122-834.jpg", alt: "Staff member 4" },
         { src: "http://img.b2bpic.net/free-photo/mourning-family-together-cemetery_23-2149435485.jpg", alt: "Staff member 5" },
