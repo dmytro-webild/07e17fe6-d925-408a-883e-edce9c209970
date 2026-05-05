@@ -171,7 +171,7 @@ export default function LandingPage() {
           title: "Quick Links",          items: [
             { label: "Home", href: "#hero" },
             { label: "About", href: "#about" },
-            { label: "Contact", href: "#contact" },
+            { label: "Contact Us", href: "#contact" },
           ],
         },
         {
