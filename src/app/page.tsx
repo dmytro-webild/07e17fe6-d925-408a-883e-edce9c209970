@@ -76,7 +76,7 @@ export default function LandingPage() {
       title="Committed to Compassionate Care"
       description="At Matjokane Funeral Services, we understand the difficulty of losing a loved one. We provide dignified funeral services with deep respect for South African traditions, ensuring your family feels supported throughout the grieving process."
       metrics={[
-        { value: "20+", title: "Years Experience" },
+        { value: "17+", title: "Years Experience" },
         { value: "100%", title: "Dedication" },
         { value: "24/7", title: "Support" },
       ]}
