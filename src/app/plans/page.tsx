@@ -64,7 +64,7 @@ export default function PlansPage() {
                 title: "Quick Links",                items: [
                   { label: "Home", href: "/" },
                   { label: "About", href: "/#about" },
-                  { label: "Contact", href: "/#contact" },
+                  { label: "Contact Us", href: "/#contact" },
                 ],
               },
               {
