@@ -187,7 +187,7 @@ export default function LandingPage() {
           ],
         },
       ]}
-      copyrightText="© 2025 | Matjokane Funeral Services"
+      copyrightText="© 2026 | Matjokane Funeral Services"
     />
   </div>
       </ReactLenis>
