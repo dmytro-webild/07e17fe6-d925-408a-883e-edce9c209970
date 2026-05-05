@@ -46,7 +46,7 @@ export default function LandingPage() {
       title="MINTIRHO YA VULA VULA "
       description="Matjokane Funeral Services provides professional and supportive burial arrangements at 4358 Lesedi Street, ext 4, Nellmapius, Pretoria, 0122."
       buttons={[
-        { text: "View Our Plans", href: "#pricing" },
+        { text: "View Our Plans", href: "/plans" },
         { text: "Contact Us", href: "#contact" },
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1775984966345-ka81w1be.jpg?_wi=1"
@@ -168,7 +168,7 @@ export default function LandingPage() {
         {
           title: "Services",          items: [
             { label: "Funeral Planning", href: "#features" },
-            { label: "Pricing", href: "#pricing" },
+            { label: "Pricing", href: "/plans" },
           ],
         },
         {
