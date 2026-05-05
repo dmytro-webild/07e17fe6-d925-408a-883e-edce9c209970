@@ -44,7 +44,7 @@ export default function LandingPage() {
       <HeroBillboard
       background={{ variant: "gradient-bars" }}
       title="MINTIRHO YA VULA VULA "
-      description="Matjokane Funeral Services provides professional and supportive burial arrangements at 4358 Lesedi Street, Pretoria."
+      description="Matjokane Funeral Services provides professional and supportive burial arrangements at 4358 Lesedi Street, ext 4, Pretoria, 0122."
       buttons={[
         { text: "View Our Plans", href: "#pricing" },
         { text: "Contact Us", href: "#contact" },
