@@ -43,12 +43,12 @@ export default function PlansPage() {
               {
                 id: "standard",                title: "Standard Plan",                period: "/month",                price: "R300",                features: ["Flat lid casket", "Three-tie design", "Main member coverage", "10 dependants cover", "3 months probation"],
                 button: { text: "Choose Standard" },
-                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777979662528-19bs160y.jpg",                imageAlt: "Family visiting grave of loved one", planImageClassName: "object-contain"
+                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777979662528-19bs160y.jpg",                imageAlt: "Family visiting grave of loved one"
               },
               {
                 id: "casket",                title: "Casket Plan",                period: "/month",                price: "R1000",                features: ["Premium casket", "Full casket honours", "Main member coverage", "6 dependants cover", "3 months probation"],
                 button: { text: "Choose Premium" },
-                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777979847940-5r0zj0so.jpg",                imageAlt: "Family visiting grave of loved one", planImageClassName: "object-contain"
+                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777979847940-5r0zj0so.jpg",                imageAlt: "Family visiting grave of loved one"
               },
             ]}
             title="Funeral Plans & Packages"
