@@ -160,6 +160,7 @@ export default function LandingPage() {
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777985400123-6tg5n05w.jpg"
       mediaAnimation="slide-up"
       buttonText="Send Message"
+      inputPlaceholder=""
     />
   </div>
 
