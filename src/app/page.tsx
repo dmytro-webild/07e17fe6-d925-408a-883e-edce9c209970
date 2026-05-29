@@ -39,12 +39,12 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarStyleApple
       navItems={[
-        { name: "Home", id: "hero" },
-        { name: "About", id: "about" },
-        { name: "Services", id: "features" },
-        { name: "Plans", id: "pricing" },
-        { name: "Gallery", id: "gallery" },
-        { name: "Contact", id: "contact" },
+        { name: "Home", id: "/" },
+        { name: "About", id: "/#about" },
+        { name: "Services", id: "/#features" },
+        { name: "Plans", id: "/plans" },
+        { name: "Gallery", id: "/#gallery" },
+        { name: "Contact", id: "/#contact" }
       ]}
     />
   </div>
@@ -56,7 +56,7 @@ export default function LandingPage() {
       description="Matjokane Funeral Services provides professional and supportive burial arrangements at 4358 Lesedi Street, ext 4, Nellmapius, Pretoria, 0122."
       buttons={[
         { text: "View Our Plans", href: "/plans" },
-        { text: "Contact Us", href: "#contact" },
+        { text: "Contact Us", href: "/#contact" },
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777981255067-aehbn3xj.jpg"
       imageAlt="Matjokane Funeral Services ceremony setup"
@@ -156,7 +156,7 @@ export default function LandingPage() {
       background={{ variant: "gradient-bars" }}
       tag="Contact Us"
       title="We are here to support you"
-      description="4358 Lesedi Street, Extension 4, Pretoria, 0122. Operating hours: Mon-Fri 08:00–17:00, Sat 08:00–15:00, Sun 08:00–14:30. Call Now: +27 12 000 0000 for urgent inquiries."
+      description="4358 Lesedi Street, Extension 4, Pretoria, 0122. Operating hours: Mon-Fri 08:00–17:00, Sat 08:00–15:00, Sun 08:00–14:30. Call Now: 083 304 2400 for urgent inquiries."
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777985400123-6tg5n05w.jpg"
       mediaAnimation="slide-up"
       buttonText="Send Message"
@@ -169,14 +169,14 @@ export default function LandingPage() {
       columns={[
         {
           title: "Quick Links",          items: [
-            { label: "Home", href: "#hero" },
-            { label: "About", href: "#about" },
-            { label: "Contact Us", href: "#contact" },
+            { label: "Home", href: "/" },
+            { label: "About", href: "/#about" },
+            { label: "Contact Us", href: "/#contact" },
           ],
         },
         {
           title: "Services",          items: [
-            { label: "Funeral Planning", href: "#features" },
+            { label: "Funeral Planning", href: "/#features" },
             { label: "Pricing", href: "/plans" },
           ],
         },
