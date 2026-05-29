@@ -29,7 +29,7 @@ export default function PlansPage() {
               { name: "Services", id: "/#features" },
               { name: "Plans", id: "/plans" },
               { name: "Gallery", id: "/#gallery" },
-              { name: "Contact", id: "/#contact" },
+              { name: "Contact", id: "/#contact" }
             ]}
           />
         </div>
