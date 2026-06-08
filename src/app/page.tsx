@@ -64,9 +64,9 @@ export default function LandingPage() {
       avatars={[
         { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777978894588-ijj2oxn0.jpg", alt: "Staff member 1" },
         { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777978933948-rckos5wl.jpg", alt: "Staff member 2" },
-        { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777979066191-suc1dpur.jpg", alt: "Staff member 3" },
-        { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777979097241-ne2zfj11.jpg", alt: "Staff member 4" },
-        { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777979135490-e5z7weun.jpg", alt: "Staff member 5" },
+        { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777978996614-22b64x6u.jpg", alt: "Staff member 3" },
+        { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777979066191-suc1dpur.jpg", alt: "Staff member 4" },
+        { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777979097241-ne2zfj11.jpg", alt: "Staff member 5" },
       ]}
       avatarText="Trusted by over 3,000 families"
       marqueeItems={[
@@ -154,9 +154,7 @@ export default function LandingPage() {
       <ContactText
       useInvertedBackground={true}
       background={{ variant: "gradient-bars" }}
-      tag="Contact Us"
-      title="We are here to support you"
-      description="4358 Lesedi Street, Extension 4, Nellmapius, Pretoria, 0122. Operating hours: Mon-Fri 08:00–17:00, Sat 08:00–15:00, Sun 08:00–14:30. For urgent inquiries, call us directly."
+      text="4358 Lesedi Street, Extension 4, Nellmapius, Pretoria, 0122. Operating hours: Mon-Fri 08:00–17:00, Sat 08:00–15:00, Sun 08:00–14:30. For urgent inquiries, call us directly."
       buttons={[{ text: "Call Now", href: "tel:0833042400" }]}
     />
   </div>
