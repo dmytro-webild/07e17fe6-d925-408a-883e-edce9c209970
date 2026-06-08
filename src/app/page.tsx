@@ -154,8 +154,8 @@ export default function LandingPage() {
       <ContactText
       useInvertedBackground={true}
       background={{ variant: "gradient-bars" }}
-      text="4358 Lesedi Street, Extension 4, Nellmapius, Pretoria, 0122. Operating hours: Mon-Fri 08:00–17:00, Sat 08:00–15:00, Sun 08:00–14:30. For urgent inquiries, call us directly."
-      buttons={[{ text: "Call Now", href: "tel:0833042400" }]}
+      text="4358 Lesedi Street, Extension 4, Nellmapius, Pretoria, 0122. Operating hours: Mon-Fri 08:00–17:00, Sat 08:00–15:00, Sun 08:00–14:30. For urgent inquiries, please call us at 083 304 2400."
+      buttons={[]}
     />
   </div>
 
