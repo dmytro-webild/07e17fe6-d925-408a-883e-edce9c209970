@@ -3,7 +3,7 @@
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import { Heart, Shield, Truck, MessageCircle } from "lucide-react";
-import ContactSplit from '@/components/sections/contact/ContactSplit';
+import ContactText from '@/components/sections/contact/ContactText';
 import FeatureCardTwentySix from '@/components/sections/feature/FeatureCardTwentySix';
 import FooterBaseCard from '@/components/sections/footer/FooterBaseCard';
 import HeroBillboard from '@/components/sections/hero/HeroBillboard';
@@ -74,7 +74,7 @@ export default function LandingPage() {
         { type: "text", text: "Affordable Plans" },
         { type: "text", text: "24/7 Support" },
         { type: "text", text: "Professional Transport" },
-        { type: "text", text: "Bereavement Counseling" },
+        { type: "text", "text": "Bereavement Counseling" },
       ]}
     />
   </div>
@@ -151,16 +151,13 @@ export default function LandingPage() {
   </div>
 
   <div id="contact" data-section="contact">
-      <ContactSplit
+      <ContactText
       useInvertedBackground={true}
       background={{ variant: "gradient-bars" }}
       tag="Contact Us"
       title="We are here to support you"
-      description="4358 Lesedi Street, Extension 4, Pretoria, 0122. Operating hours: Mon-Fri 08:00–17:00, Sat 08:00–15:00, Sun 08:00–14:30. Call Now: 083 304 2400 for urgent inquiries."
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CFbmloG6cXAae57kfPQGZ3m3dg/uploaded-1777985400123-6tg5n05w.jpg"
-      mediaAnimation="slide-up"
-      buttonText="Send Message"
-      inputPlaceholder=""
+      description="4358 Lesedi Street, Extension 4, Nellmapius, Pretoria, 0122. Operating hours: Mon-Fri 08:00–17:00, Sat 08:00–15:00, Sun 08:00–14:30. For urgent inquiries, call us directly."
+      buttons={[{ text: "Call Now", href: "tel:0833042400" }]}
     />
   </div>
 
